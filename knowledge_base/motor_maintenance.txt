@@ -1,0 +1,50 @@
+
+MOTOR MAINTENANCE HANDBOOK
+
+1. Overview
+Electric motors are used in industrial machinery to convert electrical energy into mechanical energy. Regular maintenance helps improve motor reliability and prevent unexpected failures.
+
+2. Common Motor Problems
+
+Overheating:
+Motor overheating can occur due to excessive load, poor ventilation, blocked cooling fans, damaged bearings, or voltage imbalance.
+
+Unusual Noise:
+Grinding, humming, or rattling noises may indicate bearing wear, loose mounting bolts, rotor imbalance, or misalignment.
+
+Excessive Vibration:
+Motor vibration may result from shaft misalignment, unbalanced rotating components, worn bearings, or loose foundation bolts.
+
+Motor Failure to Start:
+Possible causes include power supply failure, blown fuses, faulty contactors, overload relay activation, or damaged motor windings.
+
+3. Preventive Maintenance Procedures
+
+- Inspect motors regularly for unusual noise and vibration.
+- Check motor temperature during operation.
+- Keep cooling fans and ventilation openings clean.
+- Inspect electrical connections for looseness or overheating.
+- Check bearing condition and lubrication according to manufacturer recommendations.
+- Verify that motor mounting bolts are secure.
+- Monitor voltage and current for abnormal variations.
+
+4. Troubleshooting Guidelines
+
+If a motor overheats:
+- Check whether the motor is operating under excessive load.
+- Inspect cooling fans and ventilation openings.
+- Check bearings for wear or insufficient lubrication.
+- Verify supply voltage balance.
+
+If a motor produces unusual noise:
+- Inspect bearings.
+- Check shaft alignment.
+- Inspect mounting bolts.
+- Check for rotor imbalance.
+
+5. Safety Precautions
+
+- Disconnect the electrical supply before performing maintenance.
+- Apply lockout/tagout procedures before servicing equipment.
+- Verify that the motor is completely isolated from the power source.
+- Only qualified personnel should perform electrical repairs.
