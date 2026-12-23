@@ -127,6 +127,26 @@ The application currently uses three maintenance-related documents:
 
 These documents form the knowledge base used for retrieval and answer generation.
 
+
+## Application Screenshots
+
+### 1. Maintenance Assistant Interface
+The main interface where users can enter maintenance-related questions.
+
+![Maintenance Assistant Interface](screenshots/maintenance-rag-assistant.png)
+
+### 2. AI-Generated Response
+Displays the generated answer based on relevant information retrieved from the maintenance knowledge base.
+
+![AI-Generated Response](screenshots/maintenance-rag-assistant(2).png)
+![AI-Generated Response](screenshots/maintenance-rag-assistant(3).png)
+
+### 3. Retrieved Document Context
+Displays the retrieved document chunks, source filenames, chunk indexes, and cosine distances used to generate the answer.
+
+![Retrieved Document Context](screenshots/maintenance-rag-assistant(4).png)
+
+
 ## Installation and Setup
 
 ### 1. Clone the Repository
