@@ -1,6 +1,4 @@
-
 import re
-
 
 def split_documents(documents, chunk_size=700, chunk_overlap=100):
     """
@@ -38,7 +36,6 @@ def split_documents(documents, chunk_size=700, chunk_overlap=100):
             if len(paragraph) <= chunk_size:
                 units.append(paragraph)
             else:
-                # Split longer paragraphs into sentences
                 sentences = re.split(
                     r"(?<=[.!?])\s+",
                     paragraph
@@ -51,7 +48,6 @@ def split_documents(documents, chunk_size=700, chunk_overlap=100):
                         if sentence:
                             units.append(sentence)
                     else:
-                        # Fallback for unusually long sentences
                         for start in range(0, len(sentence), chunk_size):
                             part = sentence[start:start + chunk_size]
                             units.append(part)
@@ -103,7 +99,6 @@ def split_documents(documents, chunk_size=700, chunk_overlap=100):
                 overlap_length += len(previous_unit)
                 next_start -= 1
 
-            # Always move forward to avoid an infinite loop
             start = max(start + 1, next_start)
 
     return chunks
