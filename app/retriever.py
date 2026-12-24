@@ -1,4 +1,3 @@
-
 from app.embeddings import generate_query_embedding
 from app.vector_store import get_vector_collection
 
